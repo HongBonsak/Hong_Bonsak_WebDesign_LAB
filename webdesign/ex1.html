@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Query Example</title>
+<style>
+    body {
+        display: flex;              
+        justify-content: center;    
+        align-items: center;       
+        height: 100vh;              
+    }
+    .container {
+        border: 2px solid black; 
+        padding: 30px;
+        width: 60px;
+        height: 60px;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .box {
+        background-color: green; 
+        padding: 30px;
+        width: 30px;
+        height: 30px;
+    
+    }
+    @media (min-width: 414px) {
+        .box {
+            background-color: red;
+        }
+    }
+    @media (min-width:768px) {
+        .box {
+            background-color: orange;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">box</div>
+    </div>
+    <div class="container">
+        <div class="box">box</div>
+    </div>
+</body>
+</html>
